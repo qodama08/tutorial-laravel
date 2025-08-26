@@ -13,6 +13,6 @@
         }
     </style>
 <div class="footer">
-    <span>Copyright muhIdris tutorial laravel</span>
+    <span>Copyright Qodama Tutorial laravel</span>
 </div>
 {{-- File ini berisi tampilan footer yang akan selalu muncul di bawah halaman --}}
