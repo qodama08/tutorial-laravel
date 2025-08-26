@@ -82,7 +82,7 @@
 
                     @empty
                         <tr>
-                            <td colspan="5" class="text-center">Data yang anda cari GA ADAA YA!!!</td>
+                            <td colspan="5" class="text-center">Data yang anda cari tidak ditemukan</td>
                         </tr>
                     @endforelse
 
@@ -102,11 +102,11 @@
                     @method('DELETE')
                     {{-- Token CSRF untuk keamanan, dan method DELETE untuk menghapus data. --}}
                     <div class="modal-header">
-                        <h1 class="modal-title fs-5" id="staticBackdropLabel">Konfirmasi lekk!!</h1>
+                        <h1 class="modal-title fs-5" id="staticBackdropLabel">Konfirmasi</h1>
                         <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
                     </div>
                     <div class="modal-body">
-                        {{ $item->nama_produk }} akan dihapus, apakah kamu yakin???
+                        {{ $item->nama_produk }} akan dihapus,yakin?
                         {{-- Pesan konfirmasi sebelum menghapus produk. --}}
                     </div>
                     <div class="modal-footer">

@@ -16,7 +16,7 @@ Route::get('/about', function () {
 });
 
 
-Route::view('/contact','pages.contact'); 
+Route::view('/contact','pages.contact');
 //satu controler dengan method
 Route::get('/product',[ProdukController::class, 'index']);// read data menampilkan data
 

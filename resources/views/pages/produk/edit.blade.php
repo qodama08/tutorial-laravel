@@ -33,7 +33,7 @@
                     <div class="col-12">
                         <div class="form-floating">
                             <textarea class="form-control" name="deskripsi" placeholder="Leave a comment here" style="height: 100px">{{ $data->deskripsi_produk }}</textarea>
-                            <label >deskripsi Produk</label>
+                            <label >Deskripsi Produk</label>
                              @error('deskripsi')
                              {{-- Menampilkan pesan error jika validasi gagal --}}
                              <div id="emailHelp" class="form-text text-danger">{{$message}}</div>
